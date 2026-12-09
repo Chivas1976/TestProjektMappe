@@ -1,61 +1,59 @@
-# MeinCoolesProjekt
+# Aufgabenverwaltung â€“ C# / .NET 9
 
-Eine einfache **Konsolen-To-Do-Anwendung** in C# (.NET).
-
-Dieses Projekt wurde erstellt, um grundlegende Konzepte zu üben:
-- Arbeiten mit der Konsole
-- Benutzer-Eingaben verarbeiten
-- Listen und einfache Logik
-- Strukturierter und sauberer Code
-- Git & GitHub Workflow
-
----
+Eine strukturierte Konsolenanwendung zur lokalen Verwaltung
+von Aufgaben, entwickelt als persÃ¶nliches C#-Lernprojekt.
 
 ## Funktionen
 
-- Aufgaben hinzufügen
-- Aufgaben anzeigen
+- Aufgaben hinzufÃ¼gen, anzeigen und bearbeiten
 - Aufgaben als erledigt markieren
-- Aufgaben löschen
-- Hilfe anzeigen
-- Programm beenden
+- Aufgaben mit Sicherheitsabfrage lÃ¶schen
+- Ãœbersicht offener und erledigter Aufgaben
+- Dauerhafte Datenspeicherung im JSON-Format
+- Validierung von Benutzereingaben
+- Behandlung von Dateizugriffsfehlern
 
-- ## Verfügbare Befehle
+## Technologien
 
-hilfe
-ende
-hinzufuegen <Text>
-hinzufügen <Text>
-liste
-erledigt <ID>
-loeschen <ID>
+- C#
+- .NET 9
+- Objektorientierte Programmierung (OOP)
+- System.Text.Json
+- Visual Studio 2022
+- Git und GitHub
 
-Code kopieren
+## Projektstruktur
 
-## Beispiel
+| Komponente | Verantwortung |
+|---|---|
+| Program.cs | Einstiegspunkt der Anwendung |
+| Models | Datenmodell |
+| Services | GeschÃ¤ftslogik und Aufgabenverwaltung |
+| Storage | JSON-Datenspeicherung |
+| UI | KonsolenmenÃ¼ und Benutzerinteraktion |
 
-hinzufügen Milch kaufen
-hinzufuegen Lernen
-liste
-erledigt 1
-loeschen 2
-ende
-## Starten des Programms
+## Anwendung starten
 
-1. Projekt in **Visual Studio** öffnen  
-2. `F5` drücken oder auf **Start** klicken  
-3. Befehle in der Konsole eingeben
+1. Repository klonen.
+2. Projektmappe in Visual Studio Ã¶ffnen.
+3. Anwendung mit Strg + F5 starten.
+4. GewÃ¼nschte Funktion im MenÃ¼ auswÃ¤hlen.
 
----
+## Datenspeicherung
 
-## Hinweise
+Die Aufgaben werden lokal gespeichert:
 
-- Die Aufgaben werden aktuell **nur im Speicher** gehalten  
-- Nach dem Beenden des Programms gehen sie verloren  
-- (Speichern in Datei ist ein möglicher nächster Schritt)
+`%LOCALAPPDATA%\VO Web Solutions\Aufgabenverwaltung\aufgaben.json`
 
----
+## QualitÃ¤tssicherung
+
+Die Kernfunktionen, JSON-Persistenz und Eingabevalidierung
+wurden manuell getestet.
+
+Die gezielte Simulation von Dateizugriffsfehlern steht noch aus.
 
 ## Autor
 
-Lernprojekt – persönliches Übungsprojekt ??
+VO Web Solutions
+
+PersÃ¶nliches Lern- und Portfolio-Projekt.
